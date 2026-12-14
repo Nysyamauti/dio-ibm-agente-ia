@@ -52,7 +52,7 @@ def main():
         },
     ]
 
-    print(f"🚀 Enviando {len(transacoes)} eventos em JSON para '{TOPIC}'...")
+    print(f"🚀 Sending {len(transacoes)} events in JSON to '{TOPIC}'...")
 
     for tx in transacoes:
         producer.produce(
