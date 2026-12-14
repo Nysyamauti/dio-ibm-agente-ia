@@ -1,0 +1,19 @@
+{
+  "type": "record",
+  "name": "PaymentEvent",
+  "namespace": "com.bootcamp.payments",
+  "doc": "Schema base de transações de pagamento",
+  "fields": [
+    { "name": "id_transacao", "type": "string" },
+    { "name": "card_id", "type": "string" },
+    { 
+      "name": "valor", 
+      "type": "bytes", 
+      "logicalType": "decimal", 
+      "precision": 15, 
+      "scale": 2,
+      "doc": "Tipagem monetária exata combinada com decimal(15,2)" 
+    },
+    { "name": "horario", "type": "long", "logicalType": "timestamp-millis" }
+  ]
+}
