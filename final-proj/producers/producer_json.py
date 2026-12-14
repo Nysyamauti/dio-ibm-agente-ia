@@ -12,11 +12,11 @@ producer = Producer({"bootstrap.servers": BOOTSTRAP_SERVERS})
 
 def delivery_report(err, msg):
     if err is not None:
-        print(f"❌ Erro ao entregar mensagem: {err}")
+        print(f"❌ Error delivering message: {err}")
     else:
         print(
-            f"✅ [JSON] Enviado para {msg.topic()} "
-            f"[partição {msg.partition()} | offset {msg.offset()}]"
+            f"✅ [JSON] Sent to {msg.topic()} "
+            f"[partition {msg.partition()} | offset {msg.offset()}]"
         )
 
 
